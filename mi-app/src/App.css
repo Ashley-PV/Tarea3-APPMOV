@@ -1,0 +1,110 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+/* Estilos generales */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f9f9f9;
+}
+
+/* Menú lateral */
+nav {
+  width: 220px;
+  background: #2c3e50; /* fondo oscuro */
+  color: #131c44;         /* texto blanco */
+  min-height: 100vh;
+  padding: 20px;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+nav li {
+  margin: 12px 0;
+}
+
+nav a {
+  color: #170f44;           /* texto blanco */
+  text-decoration: none;
+  font-weight: bold;
+  display: block;
+  padding: 8px;
+  border-radius: 4px;
+}
+
+nav a:hover {
+  background: #6786db;   /* resalta con verde */
+  color: #fff;           /* mantiene blanco */
+}
+
+
+/* Contenido principal */
+main {
+  flex: 1;
+  padding: 30px;
+  background: #fff;
+}
+
+/* Botones */
+button {
+  background: #6786db;
+  color: #1220a1;
+  border: none;
+  padding: 8px 14px;
+  margin: 8px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #6786db;
+}
+
+/* Inputs */
+input {
+  padding: 6px;
+  margin: 6px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
